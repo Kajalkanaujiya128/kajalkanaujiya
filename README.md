@@ -58,8 +58,8 @@ Built using HTML, CSS & JavaScript
 ---
 
 ## 📫 Connect With Me
-- LinkedIn
-- Twitter/X
+- LinkedIn:https://www.linkedin.com/in/kajal-kanaujiya-622907328
+- Email:kajalkanaujiya40@gmail.com
 
 ---
 
